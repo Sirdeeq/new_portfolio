@@ -12,7 +12,6 @@ import ModalVideo from 'react-modal-video';
 import { Link } from "react-router-dom";
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import ProfessionalSummary from './ProfessionalSummary';
 gsap.registerPlugin(ScrollTrigger);
 
 const AboutV1 = () => {
