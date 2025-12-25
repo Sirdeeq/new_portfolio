@@ -1,0 +1,218 @@
+/* Theme Toggle Styles */
+.theme-toggle {
+    margin-left: 15px;
+}
+
+.theme-toggle-btn {
+    background: transparent;
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--color-primary);
+    font-size: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-toggle-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--bg-gradient);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 50%;
+}
+
+.theme-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(255, 174, 0, 0.3);
+}
+
+.theme-toggle-btn:hover::before {
+    opacity: 1;
+}
+
+.theme-toggle-btn:hover i {
+    color: var(--white);
+    z-index: 2;
+    position: relative;
+}
+
+.theme-toggle-btn i {
+    transition: all 0.3s ease;
+    z-index: 2;
+    position: relative;
+}
+
+/* Active states for different themes */
+.theme-toggle-btn.system-theme {
+    border-color: var(--color-secondary);
+    color: var(--color-secondary);
+}
+
+.theme-toggle-btn.dark-theme {
+    background: var(--dark);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.theme-toggle-btn.light-theme {
+    background: var(--white);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* Dark theme adjustments */
+.dark-theme .theme-toggle-btn {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: var(--dark-optional);
+}
+
+.dark-theme .theme-toggle-btn:hover {
+    box-shadow: 0 5px 15px rgba(255, 174, 0, 0.4);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .theme-toggle {
+        margin-left: 10px;
+    }
+    
+    .theme-toggle-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+/* Animation for theme transitions */
+.theme-toggle-btn i {
+    animation: themeIconRotate 0.3s ease;
+}
+
+@keyframes themeIconRotate {
+    0% {
+        transform: rotate(-180deg);
+        opacity: 0;
+    }
+    100% {
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Tooltip styles */
+.theme-toggle-btn:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dark);
+    color: var(--white);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    animation: tooltipFadeIn 0.3s ease forwards;
+}
+
+@keyframes tooltipFadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Integration with existing navbar styles */
+.navbar .attr-nav .theme-toggle {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .attr-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Ensure proper spacing in navigation */
+.nav-right .attr-right .attr-nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Additional theme integration */
+[data-theme="dark"] {
+    --bg-gray-secondary: var(--dark-secondary);
+    --color-heading: #ffffff;
+    --color-paragraph: #cccccc;
+}
+
+[data-theme="light"] {
+    --bg-gray-secondary: #F3F4F6;
+    --color-heading: #04000b;
+    --color-paragraph: #666666;
+}
+
+/* Smooth theme transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Dark theme body class for compatibility */
+body.dark-theme {
+    background-color: var(--dark-secondary);
+    color: #ffffff;
+}
+
+/* Home link styling adjustments */
+.navbar .nav li a {
+    transition: all 0.3s ease;
+}
+
+.navbar .nav li a.active {
+    color: var(--color-primary) !important;
+    position: relative;
+}
+
+.navbar .nav li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 2px;
+    background: var(--color-primary);
+    border-radius: 1px;
+}
+
+/* Remove dropdown arrow styling from Home link */
+.navbar .nav li a:not(.dropdown-toggle)::after {
+    display: none !important;
+}
+
+/* Ensure proper spacing for navigation items */
+.navbar .nav li {
+    margin-right: 15px;
+}
+
+.navbar .nav li:last-child {
+    margin-right: 0;
+}

@@ -1,0 +1,1 @@
+"# new_portfolio"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin git@github.com:Sirdeeq/new_portfolio.gitgit push -u origin main

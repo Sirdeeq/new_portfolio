@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "activeClass": "active",
+        "icon": "1.png",
+        "title": "Software Development & Digital Solutions",
+        "text": "Full Stack Web Applications, Mobile Apps (React Native), Backend APIs, Database Design, Payment Gateways, Cloud Deployment & Technical Consulting.",
+        "btnText": "Learn More",
+        "delay": "100ms",
+        "services": [
+            "Full Stack Web Application Development",
+            "Frontend Development (React, Next.js)",
+            "Mobile App Development (React Native – Android & iOS)",
+            "Backend Development & API Integration (Node.js, Express)",
+            "Database Design & Management (MySQL, PostgreSQL, MongoDB)",
+            "Payment Gateway & Fintech Solutions",
+            "Dashboard & Admin Panel Development",
+            "Application Testing, Debugging & Optimization",
+            "Deployment & Cloud Hosting (AWS, Vercel, Netlify)",
+            "Technical Consulting & Product Planning"
+        ]
+    },
+    {
+        "id": 2,
+        "activeClass": "",
+        "icon": "2.png",
+        "title": "UI/UX & Digital Design",
+        "text": "Complete design solutions from wireframing to final implementation. UI/UX for web & mobile, graphic design, branding, and design-to-development handoff.",
+        "btnText": "Learn More",
+        "delay": "200ms",
+        "services": [
+            "UI/UX Design for Web & Mobile Apps",
+            "Wireframing & Interactive Prototyping",
+            "Graphic Design (Flyers, Posters, Banners, Thumbnails)",
+            "Social Media & Marketing Designs",
+            "Branding & Visual Identity",
+            "Design-to-Development Handoff",
+            "Tools: Figma, Canva, Adobe Photoshop"
+        ]
+    },
+    {
+        "id": 3,
+        "activeClass": "",
+        "icon": "3.png",
+        "title": "Photography & Videography",
+        "text": "Professional photography and video production services including portraits, events, social media content, and complete post-production editing.",
+        "btnText": "Learn More",
+        "delay": "300ms",
+        "services": [
+            "Portrait Photography",
+            "Event Photography",
+            "Creative & Lifestyle Photography",
+            "Documentary & Community Photography",
+            "Photo Editing, Retouching & Color Correction",
+            "Videography & Camera Handling",
+            "Short-form Social Media Videos (Reels, Shorts, TikTok)",
+            "Educational & Explainer Videos",
+            "Event Highlight Videos",
+            "Video Editing & Post-Production",
+            "Motion Graphics & Transitions",
+            "Tools: CapCut, After Effects, Camtasia"
+        ]
+    },
+    {
+        "id": 4,
+        "activeClass": "",
+        "icon": "4.png",
+        "title": "Content Creation & Digital Media",
+        "text": "Strategic content creation, script writing, social media planning, and visual storytelling for brands, communities, and advocacy campaigns.",
+        "btnText": "Learn More",
+        "delay": "400ms",
+        "services": [
+            "Content Strategy & Creative Direction",
+            "Script Writing & Storyboarding",
+            "Tech, Health & Advocacy Content Creation",
+            "Social Media Content Planning & Execution",
+            "Visual Storytelling for Brands & Communities"
+        ]
+    },
+    {
+        "id": 5,
+        "activeClass": "",
+        "icon": "1.png",
+        "title": "Healthcare Technology & Advocacy",
+        "text": "Specialized healthcare technology solutions, patient support systems, community health education, and digital health tracking tools.",
+        "btnText": "Learn More",
+        "delay": "500ms",
+        "services": [
+            "Peer Navigation & Patient Support",
+            "ART Adherence & Viral Load Follow-up",
+            "HIV & TB Awareness Campaigns",
+            "Community Health Education",
+            "Digital Health Tracking Tools",
+            "Youth & Community Engagement Programs"
+        ]
+    },
+    {
+        "id": 6,
+        "activeClass": "",
+        "icon": "2.png",
+        "title": "Recent Work & Projects (2024-2025)",
+        "text": "Current and recent projects showcasing expertise in mobile development, payment systems, healthcare technology, and educational platforms.",
+        "btnText": "View Projects",
+        "delay": "600ms",
+        "projects": [
+            {
+                "name": "Aky Mobile Application (2025 – Present)",
+                "description": "Lead Developer on a cross-platform React Native app. Built dashboards, audio/media features, and 58-week patient care tracking. Integrated Redux and TailwindCSS for scalable UI and state management."
+            },
+            {
+                "name": "Paylob – Payment Gateway Project (2024)",
+                "description": "Founder & Developer of a secure payment gateway platform. Designed UI/UX flows and backend transaction logic. Focused on reliability, usability, and seamless digital payments."
+            },
+            {
+                "name": "iCare Plus – Digital Health Support (2024)",
+                "description": "Designed and used a custom React-based patient management system. Tracked patient encounters, adherence, and follow-ups. Supported adolescents and key populations through digital tools."
+            },
+            {
+                "name": "Elite Edu Tech – Learning Platforms",
+                "description": "Contributed to e-learning portals and dashboards. Worked on UI design, frontend logic, and content presentation. Improved accessibility and learning experience."
+            },
+            {
+                "name": "Design & Creative Content (2025)",
+                "description": "Created Canva and Photoshop designs for social media, campaigns, and branding. Designed UI/UX mockups in Figma for apps and web platforms. Produced tech, health, and advocacy visual content."
+            }
+        ]
+    }
+]

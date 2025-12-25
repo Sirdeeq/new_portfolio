@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "thumb": "1.jpg",
+        "thumbFull": "1-full.jpg",
+        "tags": ["Mobile", "React Native", "Healthcare"],
+        "title": "Aky Mobile Application",
+        "description": "Lead Developer on a cross-platform React Native app with dashboards, audio/media features, and 58-week patient care tracking. Integrated Redux and TailwindCSS for scalable UI and state management.",
+        "year": "2025 – Present",
+        "status": "In Development"
+    },
+    {
+        "id": 2,
+        "thumb": "2.jpg",
+        "thumbFull": "2-full.jpg",
+        "tags": ["Fintech", "Payment", "Full Stack"],
+        "title": "Paylob – Payment Gateway Platform",
+        "description": "Founder & Developer of a secure payment gateway platform. Designed UI/UX flows and backend transaction logic focused on reliability, usability, and seamless digital payments.",
+        "year": "2024",
+        "status": "Completed"
+    },
+    {
+        "id": 3,
+        "thumb": "3.jpg",
+        "thumbFull": "3-full.jpg",
+        "tags": ["Healthcare", "React", "Digital Health"],
+        "title": "iCare Plus – Digital Health Support",
+        "description": "Designed and developed a custom React-based patient management system. Tracked patient encounters, adherence, and follow-ups supporting adolescents and key populations through digital tools.",
+        "year": "2024",
+        "status": "Completed"
+    },
+    {
+        "id": 4,
+        "thumb": "4.jpg",
+        "thumbFull": "4-full.jpg",
+        "tags": ["Education", "E-learning", "UI/UX"],
+        "title": "Elite Edu Tech – Learning Platforms",
+        "description": "Contributed to e-learning portals and dashboards. Worked on UI design, frontend logic, and content presentation to improve accessibility and learning experience.",
+        "year": "2024",
+        "status": "Completed"
+    },
+    {
+        "id": 5,
+        "thumb": "5.jpg",
+        "thumbFull": "5-full.jpg",
+        "tags": ["Design", "Branding", "Content"],
+        "title": "Design & Creative Content Portfolio",
+        "description": "Created Canva and Photoshop designs for social media, campaigns, and branding. Designed UI/UX mockups in Figma for apps and web platforms. Produced tech, health, and advocacy visual content.",
+        "year": "2025",
+        "status": "Ongoing"
+    },
+    {
+        "id": 6,
+        "thumb": "6.jpg",
+        "thumbFull": "6-full.jpg",
+        "tags": ["Photography", "Videography", "Content"],
+        "title": "Photography & Video Production",
+        "description": "Professional photography services including portraits, events, and lifestyle photography. Video production for social media, educational content, and community advocacy campaigns.",
+        "year": "2024-2025",
+        "status": "Ongoing"
+    }
+]
